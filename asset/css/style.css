@@ -1,0 +1,332 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+  --primary-color: #fc0;
+  --secondary-color: #353535;
+  --third-color: #fff;
+}
+/* css common ceode start */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+body {
+  font-family: var(--font-family);
+}
+iconify-icon {
+  vertical-align: middle;
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+}
+.btn {
+  padding: 16px 40px;
+  border-radius: 20px;
+  color: var(--third-color);
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover {
+  background: transparent;
+}
+.btn-primary {
+  background: var(--primary-color);
+}
+.btn-primary:hover {
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+}
+.btn-secondary {
+  background: var(--third-color);
+  border: 1px solid var(--secondary-color);
+  color: var(--secondary-color);
+}
+.btn-secondary:hover {
+  background: transparent;
+  color: var(--secondary-color);
+  border: 1px solid var(--primary-color);
+}
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+/* css common ceode end */
+/* nav css start */
+nav {
+  box-shadow: none;
+}
+
+nav ul li {
+  padding: 0 22px;
+}
+
+nav ul li a {
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 200%;
+  color: var(--second-color);
+}
+nav ul li a.active,
+nav ul li a:hover {
+  border-bottom: 1px solid #353535;
+}
+
+nav .navbar-toggler {
+  border: none;
+  border: 1px solid #353535;
+  background: white;
+  color: var(--second-color);
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler:hover {
+  box-shadow: none;
+  outline: none;
+}
+/* nav css end */
+/* banner section css start */
+#banner {
+  padding: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+#banner .text {
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--secondary-color);
+}
+#banner .text span {
+  color: var(--primary-color);
+}
+#banner h1 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 64px;
+  color: var(--secondary-color);
+}
+#banner p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 180%;
+  color: var(--secondary-color);
+}
+#banner .banner-img img {
+  width: 100%;
+}
+#banner .btn {
+  margin-top: 40px;
+  margin-right: 20px;
+}
+#banner .social-icons {
+  margin-top: 40px;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color: var(--secondary-color);
+}
+#banner .social-icons span {
+  margin-top: 40px;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color: var(--secondary-color);
+}
+#banner .social-icons a {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  font-size: 20px;
+  text-align: center;
+  background: #f4f3f3;
+  color: var(--secondary-color);
+  border-radius: 50%;
+  margin: 0 5px;
+}
+#banner .mouse {
+  font-size: 50px;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+}
+/* banner section css end */
+/* About section css start */
+#about {
+  margin-top: 100px;
+  background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+  position: relative;
+  overflow: hidden;
+}
+#about h2 {
+  margin-top: 70px;
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  color: var(--secondary-color);
+}
+#about p {
+  padding: 26px 0 45px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  color: var(--secondary-color);
+}
+#about .about-text a {
+  font-size: 18px;
+  margin-bottom: 100px;
+  background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+}
+#about img {
+  margin-top: 50px;
+  margin-right: 32px;
+}
+#about .frame {
+  position: absolute;
+  bottom: 0;
+  left: 80%;
+}
+/* About section css end */
+/* quality section css start */
+#quality {
+  padding: 100px 0;
+}
+#quality .row {
+  justify-content: space-between;
+  align-items: center;
+}
+#quality .quality-card {
+  border: none;
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+  background: #fff;
+  padding: 40px;
+  text-align: center;
+}
+#quality .quality-card img {
+  width: 78px;
+  display: block;
+  margin: auto;
+}
+#quality .quality-card h3 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 180%;
+  color: var(--secondary-color);
+}
+#quality .quality-card p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  color: #7a7a7a;
+}
+/* quality section css end */
+/* brand section css start */
+#brand{
+    border-radius: 30px;
+    background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+   margin-left: 60px;
+   margin-right: 60px;
+}
+#brand .brand-img{
+    margin-top: 25px;
+
+}
+#brand .brand-text h3{
+    margin-top: 80px;
+font-weight: 700;
+font-size: 44px;
+color: var(--secondary-color);
+}
+#brand .brand-text p{
+    padding: 20px 0;
+font-weight: 400;
+font-size: 18px;
+line-height: 190%;
+color: var(--secondary-color);
+}
+#brand .brand-text a{
+font-weight: 500;
+font-size: 17px;
+line-height: 180%;
+text-align: center;
+color: var(--secondary-color);
+}
+/* brand section css end */
+/* help section css start */
+#help{
+ margin-top: 130px;
+  margin-left: 30px;
+}
+
+
+#help .help-list{
+  border-radius: 20px;
+width: 380px;
+height: auto;
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+
+}
+#help .card-heading{
+  display: inline-block;
+
+}
+#help .help-list img{
+  margin-top: 10px;
+  margin-right: 16px;
+}
+
+#help .help-text span{
+font-weight: 700;
+font-size: 50px;
+text-align: center;
+color: var(--secondary-color);
+
+}
+#help .help-text h3{
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+text-align: center;
+color: var(--secondary-color);
+}
+#help .help-text h4{
+  display: inline-block;
+  margin-left: 150px;
+font-weight: 700;
+font-size: 40px;
+text-align: right;
+color: var(--secondary-color);
+}
+#help .help-text p{
+  margin-top: 10px;
+font-weight: 500;
+font-size: 14px;
+color: var(--secondary-color);
+}
+
+
+/* help section css end */
+
